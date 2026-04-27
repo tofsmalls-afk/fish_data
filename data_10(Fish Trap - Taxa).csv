@@ -1,0 +1,12 @@
+,Crustacean,Actinopterygii (Ray-finned Fishes),Gastropoda,Annelid,Ophiuroidea (Brittle Star),,,,Crustacean Standard Deviation,Actinopterygii (Ray-finned fishes) Standard Deviation,Gastropoda Standard Deviation,Annelid Standard Deviation,Ophiuroidea (Brittle Star) Standard Deviation,,,Habitat ,Number of Crusteceans,Number of Actinopterygii (Ray-finned fishes) ,Number of Gastropodea,Number of Annelid ,Number of Sea Stars 
+Salt Marsh,2,2.333333333,0.666666667,0,0.333333333,,,,0.577350269,0.577350269,0.577350269,0,0.577350269,,,Salt Marsh,8,4,2,0,0
+Mangrove ,1.333333333,2,0.666666667,0.5,0,,,,1.527525232,1,1,0.577350269,0,,,Salt Marsh,11,16,0,0,1
+,,,,,,,,,,,,,,,,Salt Marsh,2,8,1,0,0
+,,,,,,,,,,,,,,,,Mangrove,0,18,0,0,0
+,,,,,,,,,,,,,,,,Mangrove,6,35,1,0,0
+,,,,,,,,,,,,,,,,Mangrove,1,336,1,1,0
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,T-Test Value,0.15465988,,,

@@ -1,0 +1,32 @@
+Site,Habitat,Site + Habitat,General group,Lowest Taxonomic ID,Quantity,Total Organisms,Average Size (cm)
+LP,Saltmarsh,LP - SM,Shrimp,Eastern Grass Shrimp,7,,2.428571429
+,,LP - SM,Crab,Atlantic Blue Crab,6,,3.333333333
+,,LP - SM,Flatfish,Blackcheek Toungefish,1,,7
+,,LP - SM,Snail,Marsh Periwinkle,2,,1.25
+,,LP - SM,Goby,Darter Goby,2,,3.375
+,,LP - SM,Fish,Juvenile Spot,1,19,3.5
+LP,Mangrove,LP-M,Fish,Juvenile Spot,17,,1.470588235
+,,LP-M,Other Fish,Juvenile Bluefish,1,18,2
+A1A,Saltmarsh,A1A-SM,Crab 1,Portuninae,2,,2
+,,A1A-SM,Crab 2,Panopeidae,1,,1.5
+,,A1A-SM,Fish 1,Juvenile Spot,14,,2.285714286
+,,A1A-SM,Fish 2,Darter Goby,2,,3.25
+,,A1A-SM,Shrimp,Eastern Grass Shrimp,8,,2.3125
+,,A1A-SM,Sea Star,Brittle Star,1,28,0.5
+A1A,Mangrove,A1A-M,Crab 1,Juvenile Blue Crab,1,,3.5
+,,A1A-M,Crab 2,Decapoda,2,,1.125
+,,A1A-M,Crab 3,Decapoda,3,,0.916666667
+,,A1A-M,Fish 1,Juvenile Spot,24,,2.380434783
+,,A1A-M,Fish 2,Darter Goby,11,,3.568181818
+,,A1A-M,Flatfish,Juvenile Flatfish,2,,1
+,,A1A-M,Shrimp,Eastern Grass Shrimp,2,,3
+,,A1A-M,Snail,Marsh Periwinkle,1,46,1
+HC ,Saltmarsh,HC-SM,Nudibranch (sea slug),Lemon Drop (Cariopsilla pharpa),1,,1.5
+,,HC-SM,Crab 1,Atlantic Blue Crab,1,,4
+,,HC-SM,Fish 1 ,Darter Goby,7,,3.5
+,,HC-SM,Flatfish,Blackcheek Toungefish,1,,6
+,,HC-SM,Crab 2,Callinectus,1,11,2
+HC ,Mangrove ,HC-M,Fish 1,Juvenile Mullet,336,,2.5
+,,HC-M,Crab 1,Stone crab,1,,1
+,,HC-M,Snail ,Marsh Periwinkle,1,,1
+,,HC-M,Worm ,Ragworm ,1,339,

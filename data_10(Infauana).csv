@@ -1,0 +1,36 @@
+Site ,Habitat,Sample Number,General Group,Species,Quantity ,Total Organisms,Tray Weight (g),Dry weight + tray (g),Dry weight,Combust weight + tray (g),Combust Weight,Biomass Weight
+LP,Mangrove,1,Crab 1,fiddler crab,1,,1.43,1.53,0.1,1.47,0.04,0.06
+LP,Mangrove,1,Worm 1 ,Nematode,1,2,1.45,1.46,0.01,1.45,0,0.01
+LP,Salt Marsh,1,Worm 1 ,Nereididae,1,,1.43,1.45,0.02,1.43,0,0.02
+LP,Salt Marsh,1,Worm 2,Nereididae,1,,1.44,1.44,0,1.44,0,0
+LP,Salt Marsh,1,Worm 3,Nereididae,1,,1.4,1.4,0,1.4,0,0
+LP,Salt Marsh,1,Worm 4,Nereididae,1,,1.4,1.4,0,1.4,0,0
+LP,Salt Marsh,1,Worm 5,Nereididae,1,5,1.41,1.42,0.01,1.41,0,0.01
+A1A,Salt Marsh,1,Crab 1,Callinectus,1,,1.45,1.49,0.04,1.47,0.02,0.02
+A1A,Salt Marsh,1,Worm 1 ,fly larvae,7,8,1.4,1.41,0.01,1.41,0.01,0
+A1A,Mangrove,1,Worm 1 ,Nereididae,2,2,1.45,1.45,0,1.45,0,0
+HC,Salt Marsh,1,Worm 1 ,polychaete,1,,1.43,1.44,0.01,1.4253,-0.0047,0.0147
+,Salt Marsh,1,Worm 2,Nereididae,1,,1.44,1.44,0,1.4386,-0.0014,0.0014
+,Salt Marsh,1,Worm 3,Nereididae,1,,1.43,1.44,0.01,1.4385,0.0085,0.0015
+,Salt Marsh,1,Worm 4,Nereididae,1,,1.42,1.42,0,1.4241,0.0041,-0.0041
+,Salt Marsh,1,Worm 5,Nereididae,2,6,1.43,1.43,0,1.4275,-0.0025,0.0025
+HC,Mangrove,1,Worm 1 ,Nereididae,1,,1.42,1.43,0.01,1.4295,0.0095,0.0005
+,Mangrove,1,Worm 2,Nereididae,1,2,1.43,1.44,0.01,1.4339,0.0039,0.0061
+,,,,,,,,,,,,
+,Mangrove ,2,,,,,,,,,,
+,Mangrove ,1,,,,Fiddler Crab SD,Nematode SD,Nereidadae SD,Callinectus SD,Fly Larvae SD,Polychaete SD,
+,Mangrove ,1,,,Salt Marsh,0,0,2.645751311,0.577350269,0.577350269,0.577350269,
+,,,,,Mangrove,0.577350269,0.577350269,1,0,0,0,
+,Salt Marsh,1,,,,,,,,,,
+,Salt Marsh,2,,,,,,,,,,
+,Salt Marsh,2,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,Fiddler Crab,Nematode,Nereidadae,Callinectus,Fly Larvae,Polychaete,,,,,,
+Salt Marsh,0,0,5,0,0,0,,,,,,
+Salt Marsh,0,0,0,1,1,0,,,,,,
+Salt Marsh,0,0,4,0,0,1,,,,,,
+Mangrove,1,1,0,0,0,0,,,,,,
+Mangrove,0,0,1,0,0,0,,,,,,
+Mangrove,0,0,2,0,0,0,,,,,,
